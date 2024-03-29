@@ -1,16 +1,3 @@
-# Introduction
-> **Note**: This API is not available in Wix Editor.
-
-A vector image used as the icon for the hamburger close button. When the users clicks the icon the hamburger menu container closes.
-
-The following formats are supported:
-
-* Vector images from the Media Manager: wix:vector://v1/<vector_uri>/<filename>
-* Vector images from the web: http(s)://<vector image url>
-* Vector XML string: <svg>...</svg>
-
-> **Note**: [Image Buttons](https://support.wix.com/en/article/wix-editor-adding-and-setting-up-an-image-button) don't support this property.
-
 ## HamburgerMenuContainer
 The hamburger menu container holds the items of an expanded [hamburger menu](https://support.wix.com/en/article/editor-x-using-hamburger-menus). It features a list of menu items that navigate to sections or pages on your site, a fullscreen overlay, and a button to close the menu.
 
