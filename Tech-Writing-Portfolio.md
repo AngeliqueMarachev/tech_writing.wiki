@@ -1,4 +1,4 @@
-# Welcome my Technical Writing 
+# Welcome to my Technical Writing Portfolio
 
 My name is Angelique. I was born in Cape Town, South Africa. I presently live in Modi'in, Israel.
 
