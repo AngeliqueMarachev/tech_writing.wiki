@@ -122,14 +122,14 @@
     On the reservation timeline, click the relevant message to edit it, or click
     <strong>+ Add message</strong> to add a new message.
     <p>
-      <img class="lb-img" src="https://res.cloudinary.com/customer-experience/image/upload/q_auto,f_auto/v1729002437/KB/GFP%20HC/Communications/timeline_1_fytz6l.png" width="70%">
+      <img class="lb-img" src="https://res.cloudinary.com/customer-experience/image/upload/q_auto,f_auto/v1729002437/KB/GFP%20HC/Communications/timeline_1_fytz6l.png" width="50%">
     </p>
     <p>
       To delete a message, hover over the relevant message on the reservation
       timeline and click
       <img src="https://res.cloudinary.com/customer-experience/image/upload/q_auto,f_auto/v1732018948/KB/GFP%20HC/Icons/trash-2_hbtsyy.png" alt="Trash icon">.
       In the pop-up, click <strong>Remove</strong>.
-      <img class="lb-img" src="https://res.cloudinary.com/customer-experience/image/upload/q_auto,f_auto/v1727012074/KB/GFP%20HC/Communications/delete_message_pro_xqshk6.png" width="70%">
+      <img class="lb-img" src="https://res.cloudinary.com/customer-experience/image/upload/q_auto,f_auto/v1727012074/KB/GFP%20HC/Communications/delete_message_pro_xqshk6.png" width="50%">
     </p>
   </li>
   <li>
@@ -179,9 +179,9 @@
   be applied to individual messages to trigger them.&nbsp;
 </p>
 <p>
-  <img class="lb-img" src="https://res.cloudinary.com/customer-experience/image/upload/q_auto,f_auto/v1726142262/KB/GFP%20HC/Communications/AM_s_eb7zwf.png">
+  <img class="lb-img" src="https://res.cloudinary.com/customer-experience/image/upload/q_auto,f_auto/v1726142262/KB/GFP%20HC/Communications/AM_s_eb7zwf.png" width="50%"></p>
   <strong>Message name</strong>
-</p>
+
 <p>
   The name of the message is for internal use only. It will appear in the automation
   timeline and in the Inbox auto messages widget.
