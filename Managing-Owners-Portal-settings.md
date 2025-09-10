@@ -22,7 +22,7 @@
   domain URL, each owner has a unique portal.
 </p>
 <div class="note note--warning">
-  <h4 id="h_01JCGCRDQZPHJN1A1P38RS7DQM" class="note-title">Note:</h4>
+  <h5 id="h_01JCGCRDQZPHJN1A1P38RS7DQM" class="note-title">Note:</h5>
   <p>
     The default URL selected in Guesty will be the domain used for all owners.
   </p>
@@ -30,7 +30,7 @@
 <p>
   Follow the instructions below to choose a URL for your Owners Portal website.
 </p>
-<h4 id="01J84MZ6YRQXKS5ZAGGZ74XRZJ">Step by step:</h4>
+<h5 id="01J84MZ6YRQXKS5ZAGGZ74XRZJ">Step by step:</h5>
 <ol>
   <li>
     Sign in to your <strong>Guesty account</strong>.
@@ -87,7 +87,7 @@
 <p>
   Follow the instructions to adjust settings for each owner as needed.
 </p>
-<h4 id="01J84H56RMEWNVS34FNEC6A3H7">Step by step:</h4>
+<h5 id="01J84H56RMEWNVS34FNEC6A3H7">Step by step:</h5>
 <ol>
   <li>
     Sign in to your <strong>Guesty account</strong>.
