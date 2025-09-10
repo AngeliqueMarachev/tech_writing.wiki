@@ -3,8 +3,9 @@
   required to meet the legal and regulatory standards for rental properties, ensuring
   compliance with local safety, health, and environmental laws and regulations.
 </p>
+
 <div class="note note--danger">
-  <h4 id="h_01JV1KFM9XCYBR92F9G0JBH4EK" class="note-title">Important:</h4>
+  <h5 id="h_01JV1KFM9XCYBR92F9G0JBH4EK" class="note-title">Important:</h5>
   <p>
     Listings that legally require a license mustn't be published without the
     required information. Contact your local authority to obtain a valid license
@@ -27,7 +28,7 @@
   Follow the instructions below to add or edit the compliance property information
   to your listing.
 </p>
-<h4 id="h_01JFYW8JNVAMS4RSYQ66WFHTTP">Step by step:</h4>
+<h5 id="h_01JFYW8JNVAMS4RSYQ66WFHTTP">Step by step:</h5>
 <ol>
   <li>
     Sign in to your <strong>Guesty account.</strong>
@@ -60,8 +61,9 @@
           <li>
             Listings that require compliance information: Click on the
             "Vrbo license details section" link and continue to the next
-            step.<br>
-            <img src="https://res.cloudinary.com/customer-experience/image/upload/v1747036040/KB/GFP%20HC/Booking%20Channels/Vrbo/compliance_link_1_h2s6hs.png">
+            step.
+<p>
+            <img src="https://res.cloudinary.com/customer-experience/image/upload/v1747036040/KB/GFP%20HC/Booking%20Channels/Vrbo/compliance_link_1_h2s6hs.png"></p>
           </li>
         </ul>
       </li>
@@ -88,7 +90,7 @@
 </ol>
 <h3 id="h_01JV1RNB8JPMTZZ01ZRTE3ZYB2">Compliance errors</h3>
 <div class="note note--danger">
-  <h4 id="h_01JFYWVHDH3QWFMBFQN26EA8MJ" class="note-title">Important:</h4>
+  <h5 id="h_01JFYWVHDH3QWFMBFQN26EA8MJ" class="note-title">Important:</h5>
   <p>
     Guesty validates the format of these input fields, but ensuring the accuracy
     of the information remains your responsibility.
