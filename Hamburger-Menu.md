@@ -1,9 +1,9 @@
 ## HamburgerMenuContainer
 The hamburger menu container holds the items of an expanded [hamburger menu](https://support.wix.com/en/article/editor-x-using-hamburger-menus). It features a list of menu items that navigate to sections or pages on your site, a fullscreen overlay, and a button to close the menu.
 
-### Introduction
 > **Note**: This API is not available in Wix Editor.
 
+### Introduction
 The [hamburger menu](https://support.wix.com/en/article/editor-x-using-hamburger-menus) is a compact navigational component used to save space on your site. Represented by an icon and usually positioned in the corner of a site, the menu remains hidden until the user clicks on the icon. This activates the hamburger menu container to expand and reveal the menu items.
 
 The hamburger menu container consists of a list of links that guide the user to pages on your site. It also includes a fullscreen overlay and a close button, which users can click to collapse the menu back to its hidden state.
@@ -11,17 +11,17 @@ The hamburger menu container consists of a list of links that guide the user to 
 ## HamburgerOverlay
 Represents the fullscreen overlay that appears when the [hamburger menu](https://support.wix.com/en/article/editor-x-using-hamburger-menus) is open.
 
-### Introduction
 > **Note**: This API is not available in Wix Editor.
 
+### Introduction
 The hamburger overlay is a visual component, which appears as a dark layer beneath the hamburger menu container. The overlay displays when the hamburger menu container is open. Its function is to direct user attention towards the menu items for improved navigation.
 
 ## HamburgerCloseButton
 Represents the icon button that closes the [hamburger menu](https://support.wix.com/en/article/editor-x-using-hamburger-menus).
 
-### Hamburger Close Button CSS Classes
 > **Note**: This feature is only available to Wix Studio users.
 
+### Hamburger Close Button CSS Classes
 You can use the classes listed below to style your `HamburgerCloseButton` elements with CSS.
 
 For more information on styling your elements with CSS, see [Styling Elements with CSS](https://www.wix.com/velo/reference/$w/styling-elements-with-css) and the [MDN CSS reference docs](https://developer.mozilla.org/en-US/docs/Learn/CSS).
