@@ -1,7 +1,7 @@
 # Introduction
 Editor X allows you to create [effects](https://support.wix.com/en/article/editor-x-about-click-and-hover-interactions-beta#choosing-and-customizing-effects) that change the way elements are displayed on your site.
 
-This mixin provides functionality that allows you to control the display of effects defined for an element.
+This mixin provides enables you to control the display of effects defined for an element.
 
 > **Note**:
 This mixin can only be used in Editor X.
