@@ -22,8 +22,11 @@ Sometimes you may need to add private information such as an API key to your sit
 API keys and other Secrets are a sensitive resource, since they usually allow you to perform restricted operations. Never add secrets to your page, site, and public code, since anyone can access them. Backend code is secured, but you should follow security best practices and store your secrets separately from the code. Here's why:
 
 **Code Sharing:** You may want to collaborate and share your code with others or manage it in a public repository, increasing the potential for accidental leakage of secrets.
+
 **Code Reuse**: Since code is often reused, your hardcoded secrets may be copied, increasing risk of exposure.
+
 **Public Exposure**: Hardcoded secrets are visible on your screen, exposing them to potential passerby.
+
 Instead of hardcoding your secrets, you can use the Secrets Manager and the Velo [Secrets API](https://www.wix.com/corvid/reference/wix-secrets-backend.html) to safely work with secrets in your code.
 
 ### How It Works
@@ -49,7 +52,6 @@ To use the Secrets Manager, click  and then **Start Coding** (Wix Studio), or en
 
 > **Notes:**
 > If you duplicate your site, secrets stored in the Secrets Manager are not transferred to the duplicated site.
-
 > If you transfer your site, only the new site owner will have access to secrets stored in the Secrets Manager.
 
 ## Access the Secrets Manager
