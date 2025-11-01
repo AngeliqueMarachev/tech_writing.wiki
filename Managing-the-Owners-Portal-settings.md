@@ -68,11 +68,6 @@
   <img class="lb-img" src="https://res.cloudinary.com/customer-experience/image/upload/q_auto,f_auto/v1727185248/KB/GFP%20HC/Owners/default_portal_settings_mo4c7e.png">
 </p>
 <p>
-  Learn more about the
-  <a href="#01J8HN9RP31JHMTNEC93ZBRBTS">performance metrics</a> and the features
-  you can enable below.
-</p>
-<p>
   Once you've defined your preferred default portal settings, click
   <strong>Save</strong>. In the popup click <strong>A</strong><strong>pply to all</strong>
   to apply the the default portal settings to current and future owners. Alternatively,
