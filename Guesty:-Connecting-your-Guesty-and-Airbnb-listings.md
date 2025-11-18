@@ -65,7 +65,7 @@
       to prepare the listing for connection.
     </p>
     <div class="note note--danger">
-      <h4 class="note-title" id="h_01K8MXPP6XAZ12N3SN4N718XTE">Important:</h4>
+      <p<strong>>Important:</strong></p>
       <p>
         This action is a prerequisite to connect the listing to Airbnb and
         doesn't automatically enable new reservations. If this toggle is
