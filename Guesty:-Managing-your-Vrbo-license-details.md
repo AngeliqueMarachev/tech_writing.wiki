@@ -88,7 +88,7 @@
     Click <strong>Save</strong>.
   </li>
 </ol>
-<h3 id="h_01JV1RNB8JPMTZZ01ZRTE3ZYB2">Compliance errors</h3>
+<h2 id="h_01JV1RNB8JPMTZZ01ZRTE3ZYB2">Compliance errors</h2>
 <div class="note note--danger">
   <p></strong>Important:</strong></p>
   <p>
@@ -155,7 +155,7 @@
     </tr>
   </tbody>
 </table>
-<h3 id="h_01JV1KAEAJBSBHQG1FG19H9MGW">Troubleshooting</h3>
+<h2 id="h_01JV1KAEAJBSBHQG1FG19H9MGW">Troubleshooting</h2>
 <h4 id="h_01JV1KB2C4RF1QZHC2E0XSWG5A">
   Listing stuck in "Pending" after updating compliance information
 </h4>
