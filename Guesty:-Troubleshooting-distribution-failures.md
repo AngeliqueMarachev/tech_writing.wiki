@@ -21,22 +21,22 @@
 </h3>
 <ul>
   <li><p><strong>
-    The listing failed to connect</strong></p>
+    The listing failed to connect:</strong></p>
     <p>
       Get detailed information about connection issues between Guesty and your
       channels, including specific error messages and recommended solutions.
     </p>
   </li>
   <li><strong>
-    The listing photo failed to upload</strong>
+    The listing photo failed to upload:</strong>
     <p>
       Understand photo upload failures, formatting issues, or other image-related
       misalignment.
     </p>
   </li>
   <li>
-<p>
-    Sync issues:</p>
+<p><strong>
+    Sync issues:</strong></p>
     <ul>
       <li>
         Written content failed to sync
