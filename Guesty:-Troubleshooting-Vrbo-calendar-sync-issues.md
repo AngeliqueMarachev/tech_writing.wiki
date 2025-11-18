@@ -214,7 +214,7 @@
 </ol>
 <ht
 <p>
-  If these issues persist
+  If these issues persist,
   <a href="https://help.guesty.com/hc/en-gb/requests/new" target="_blank" rel="noopener noreferrer">contact us</a>
   with the following information:
 </p>
