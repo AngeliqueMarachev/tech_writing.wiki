@@ -22,7 +22,7 @@
   domain URL, each owner has a unique portal.
 </p>
 <div class="note note--warning">
-  <h5 id="h_01JCGCRDQZPHJN1A1P38RS7DQM" class="note-title">Note:</h5>
+  <p><strong>Note:</strong</p>
   <p>
     The default URL selected in Guesty will be the domain used for all owners.
   </p>
