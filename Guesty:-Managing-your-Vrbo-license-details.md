@@ -5,7 +5,7 @@
 </p>
 
 <div class="note note--danger">
-  <h5 id="h_01JV1KFM9XCYBR92F9G0JBH4EK" class="note-title">Important:</h5>
+  <p></strong>Important:</strong></p>
   <p>
     Listings that legally require a license mustn't be published without the
     required information. Contact your local authority to obtain a valid license
@@ -90,7 +90,7 @@
 </ol>
 <h3 id="h_01JV1RNB8JPMTZZ01ZRTE3ZYB2">Compliance errors</h3>
 <div class="note note--danger">
-  <h5 id="h_01JFYWVHDH3QWFMBFQN26EA8MJ" class="note-title">Important:</h5>
+  <p></strong>Important:</strong></p>
   <p>
     Guesty validates the format of these input fields, but ensuring the accuracy
     of the information remains your responsibility.
