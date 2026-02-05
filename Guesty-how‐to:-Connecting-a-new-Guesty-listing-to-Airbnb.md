@@ -177,7 +177,7 @@
         <td style="border-style: solid; border-width: 1px; width: 25%;">
           <p>You have the listing in Airbnb, but not in Guesty.&nbsp;</p>
           <div class="note note--danger">
-            <h5 class="note-title" id="h_01KGEPQNG73GB51YKJ19HJTPWZ">Important:</h5>
+            <p class="note-title" id="h_01KGEPQNG73GB51YKJ19HJTPWZ"><strong>Important:</strong></p>
             <p>Never use this if the listing is already in Guesty.</p>
           </div>
         </td>
