@@ -68,7 +68,7 @@
       to prepare the listing for connection.
     </p>
     <div class="note note--danger">
-      <h4 class="note-title" id="h_01K8MXPP6XAZ12N3SN4N718XTE">Important:</h4>
+      <h5 class="note-title" id="h_01K8MXPP6XAZ12N3SN4N718XTE">Important:</h5>
       <p>
         This action is a prerequisite to connect the listing to Airbnb and
         doesn't automatically enable new reservations. If this toggle is off,
@@ -124,7 +124,7 @@
     </p>
 </p>
 <div class="note note--danger">
-            <h4 class="note-title" id="h_01KGEPQNG73GB51YKJ19HJTPWZ">Note:</h4>
+            <h5 class="note-title" id="h_01KGEPQNG73GB51YKJ19HJTPWZ">Note:</h5>
             <p>This method is not supported for newly created Guesty listings.</p>
           </div>
   </li>
@@ -177,7 +177,7 @@
         <td style="border-style: solid; border-width: 1px; width: 25%;">
           <p>You have the listing in Airbnb, but not in Guesty.&nbsp;</p>
           <div class="note note--danger">
-            <h4 class="note-title" id="h_01KGEPQNG73GB51YKJ19HJTPWZ">Important:</h4>
+            <h5 class="note-title" id="h_01KGEPQNG73GB51YKJ19HJTPWZ">Important:</h5>
             <p>Never use this if the listing is already in Guesty.</p>
           </div>
         </td>
